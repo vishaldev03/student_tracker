@@ -33,6 +33,8 @@ student_tracker/
 ├── database/
 │   ├── __init__.py
 │   ├── connection.py      # PostgreSQL database connection setup
+│   ├── models.py
+│   ├── orm.connection.py
 │   └── schema.sql         # SQL table definitions
 │
 ├── modules/
@@ -44,5 +46,6 @@ student_tracker/
 │   └── performance.py     # Marks entry & performance reports
 │
 ├── .gitignore             # Excludes .env and cache files
+├── api.main.py            # using for swagger ui
 ├── main.py                # Application entry point & console menu
 └── requirements.txt       # Project dependencies
