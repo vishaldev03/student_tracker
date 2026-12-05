@@ -13,7 +13,7 @@ daily attendance tracking, and academic performance reporting.
 - **📅 Attendance Tracking:** Mark daily student attendance and generate detailed attendance reports.
 - **📊 Performance Analytics:** Record student marks and view comprehensive academic performance reports.
 - **🗄️ Relational Database Integration:** Powered by PostgreSQL with structured schema design and connection pooling via `psycopg2`.
-
+    💭 main entry point for handling API routes and endpoints
 ---
 
 ## 🛠️ Tech Stack
