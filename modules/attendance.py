@@ -63,7 +63,7 @@ def view_attendance():
             FROM attendance a
             JOIN student s ON a.student_id = s.id
             JOIN subject sub ON a.subject_id = sub.id
-            ORDER BY a.date DESC, s.name;
+            ORDER BY a.id ASC;
         """
         cursor.execute(query)
         records = cursor.fetchall()

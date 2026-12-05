@@ -62,7 +62,7 @@ def view_performance():
             FROM marks m
             JOIN student s ON m.student_id = s.id
             JOIN subject sub ON m.subject_id = sub.id
-            ORDER BY s.name, sub.subject_name;
+            ORDER BY m.id ASC;
         """
         cursor.execute(query)
         records = cursor.fetchall()
